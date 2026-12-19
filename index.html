@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow</title>
+</head>
+
+<body>
+    
+    <header>
+        <h1>TaskFlow</h1>
+        <p>Görevlerini kolayca yönet.</p>
+    </header>
+
+    <main>
+        <h2>Görevlerim</h2>
+
+        <form>
+            <label for="taskName">Yeni görev:</label>
+            <input
+                type="text"
+                id="taskName"
+                name="taskName"
+                placeholder="Görevini yaz"
+                required
+            >
+            <button type="submit">Görev ekle</button>
+        </form>
+
+        <div>
+            <label for="taskFilter">Görevleri filtrele:</label>
+            <select id="taskFilter" name="taskFilter" >
+                <option value="all">Tümü</option>
+                <option value="active">Devam edenler</option>
+                <option value="completed">Tamamlananlar</option>
+            </select>
+        </div>
+
+        <ul id="taskList">
+            <li>
+                <input type="checkbox">
+                HTML ögren
+            </li>
+            <li>
+                <input type="checkbox">
+                CSS ögren
+            </li>
+            <li>
+                <input type="checkbox">
+                JavaScript ögren
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>TaskFlow</p>
+    </footer>
+</body>
+</html>
